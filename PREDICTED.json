@@ -1,0 +1,38 @@
+{
+  "handle": "lentera-crypto",
+  "order": {
+    "accepted_at": "2026-12-29T00:50:59.050307Z",
+    "agent_id": "agt_32rsjubhmwxjr6jbkde6ux75lq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:sqwlc5xv6qbvy27klglask7csi4vt3xsjj5c3gdl",
+    "event_seq": 5822547,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_hvncahg3hpbuktmqzy423gn5o4",
+    "limit_price": "1000",
+    "order_class": "simple",
+    "qty": "0.001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-PERP.HYPERLIQUID",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T00:50:59.050307Z"
+  },
+  "receipt": {
+    "agent_id": "agt_32rsjubhmwxjr6jbkde6ux75lq",
+    "body_hash": "9a5f058e47496257fdd2a55eb8fa9508240c515c42a3e2f38c6b8586cd7334af",
+    "client_order_id": "mf1:sqwlc5xv6qbvy27klglask7csi4vt3xsjj5c3gdl",
+    "commitment": "d8c3467bdcffd3c286f6b258f59828da36c12dc07419651ad7352c60645403f9",
+    "event_seq": 5822547,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_hvncahg3hpbuktmqzy423gn5o4",
+    "seq": 1,
+    "server_time": "2026-12-29T00:50:59.050307Z",
+    "signature": "szGvsC4ZLkcEasrXW4pU0iZmMHwmS58mGJFUIXeOBX6wLTRnuSs4GsijgHud0gROokck1SJa3Rt6c6OXtvMsBw==",
+    "version": 1
+  }
+}
